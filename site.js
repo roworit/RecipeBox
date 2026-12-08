@@ -1,7 +1,7 @@
 /* Recipe Box site: language menu + translations */
 (function () {
   "use strict";
-  var L = window.I18N || {}, ORDER = ["en", "pl", "it", "fr", "de", "es", "ja", "ko", "zh"];
+  var L = window.I18N || {}, ORDER = ["en", "pl", "it", "fr", "de", "es", "ja", "ko", "zh", "ar"];
   var KEY = "rbsite-lang", page = document.body.dataset.page;
   var main = document.getElementById("main"), box = document.querySelector(".lang");
   var btn = box.querySelector(".lang-btn"), menu = box.querySelector(".lang-menu");
@@ -37,6 +37,7 @@
     var changed = lang !== cur;
     cur = lang;
     document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
     document.title = d.titles[page];
     var ui = document.querySelectorAll("[data-ui]");
     for (var i = 0; i < ui.length; i++) { var t = d.ui[ui[i].getAttribute("data-ui")]; if (t) ui[i].textContent = t; }
