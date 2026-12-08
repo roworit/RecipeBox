@@ -2,34 +2,28 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Recipe Box</title>
-<meta name="description" content="Recipe Box: keep your own recipes, photos and cooking timers on your phone.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Recipe Box · Your recipes, your phone</title>
+<meta name="description" content="Recipe Box keeps your own recipes with photos, finds them in a second, and runs several named cooking timers at the same time.">
+<meta name="theme-color" content="#C2512A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%B2%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
+<script src="i18n.js" defer></script>
+<script src="site.js" defer></script>
 </head>
-<body><div class="wrap">
-<header><div class="logo">🍲</div><div><b>Recipe Box</b><small>by rowSoft</small></div></header>
-<nav><a href="./" class="on">Home</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a></nav>
-<div class="card">
-<h1>Your recipes, your phone</h1>
-<p>Recipe Box is an Android app for cooks. Keep your own recipes with photos, find them fast, and run several named cooking timers at the same time.</p>
-<ul>
-<li>Save recipes with photos from the gallery or the camera.</li>
-<li>Search by name, ingredient or tag, and filter by type of dish.</li>
-<li>Cook mode with large steps, and an option to keep the screen on.</li>
-<li>Many named timers at once. The phone rings and tells you which one finished.</li>
-<li>Light, dark and automatic theme. 9 languages.</li>
-<li>Backup to a file on your phone, or to a private app folder in your Google Drive.</li>
-</ul>
+<body data-page="home">
+<div class="bg-blobs" aria-hidden="true"></div>
+<div class="wrap">
+<header class="top">
+<a class="brand" href="./"><span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17h10v3.5H7zM7 17c-2.7-.6-4-2.6-4-4.6a4 4 0 015-3.9 4.5 4.5 0 018 0 4 4 0 015 3.9c0 2-1.3 4-4 4.6"/></svg></span><span><b>Recipe Box</b><small data-ui="by">by rowSoft</small></span></a>
+<div class="lang">
+<button class="lang-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Language"><span class="globe">🌐</span><span class="lang-name">English</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+<ul class="lang-menu" role="listbox" aria-label="Language"><li role="option" data-l="en" tabindex="-1" aria-selected="true"><span>English</span><svg class="ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></li><li role="option" data-l="pl" tabindex="-1" aria-selected="false"><span>Polski</span><svg class="ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></li><li role="option" data-l="it" tabindex="-1" aria-selected="false"><span>Italiano</span><svg class="ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></li><li role="option" data-l="fr" tabindex="-1" aria-selected="false"><span>Français</span><svg class="ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></li><li role="option" data-l="de" tabindex="-1" aria-selected="false"><span>Deutsch</span><svg class="ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></li><li role="option" data-l="es" tabindex="-1" aria-selected="false"><span>Español</span><svg class="ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></li><li role="option" data-l="ja" tabindex="-1" aria-selected="false"><span>日本語</span><svg class="ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></li><li role="option" data-l="ko" tabindex="-1" aria-selected="false"><span>한국어</span><svg class="ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></li><li role="option" data-l="zh" tabindex="-1" aria-selected="false"><span>中文</span><svg class="ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></li></ul>
 </div>
-<div class="card">
-<h2>Your data</h2>
-<p>Your recipes stay on your phone. Recipe Box has no account, no ads and no tracking. We do not have a server, so we never receive your recipes. Read the <a href="privacy.html">privacy policy</a>.</p>
+</header>
+<nav class="tabs"><a href="./" data-ui="home" class=on aria-current=page>Home</a><a href="privacy.html" data-ui="privacy">Privacy policy</a><a href="terms.html" data-ui="terms">Terms of service</a></nav>
+<main id="main"><section class="hero"><div class="hero-txt"><span class="badge">🤖 Android app</span><h1>Your recipes,<br>your kitchen,<br>your phone.</h1><p>Recipe Box keeps your own recipes with photos, finds them in a second, and runs several named cooking timers at the same time.</p><a class="btn" href="privacy.html">🔒 Read the privacy policy</a></div><div class="hero-art" aria-hidden="true"><span class="fl f1">🍅</span><span class="fl f2">🌿</span><span class="fl f3">🧄</span><span class="fl f4">🍋</span><div class="rcard r0"><div class="ph">🍝</div><span class="heart">♥</span><b>Grandma&#x27;s lasagna</b><small>⏱ 1 h 20 min</small></div><div class="rcard r1"><div class="ph">🥗</div><span class="heart">♥</span><b>Summer salad</b><small>⏱ 15 min</small></div><div class="rcard r2"><div class="ph">🍰</div><span class="heart">♥</span><b>Lemon cake</b><small>⏱ 50 min</small></div></div></section><h2 class="sec-title">Made for the kitchen</h2><div class="feats"><div class="feat anim-in"><span class="fi">📸</span><h3>Recipes with photos</h3><p>Take a photo with the camera or pick one from the gallery.</p></div><div class="feat anim-in"><span class="fi">🔎</span><h3>Find it fast</h3><p>Search by name, ingredient or tag, and filter by type of dish.</p></div><div class="feat anim-in"><span class="fi">👩‍🍳</span><h3>Cook mode</h3><p>Big, clear steps. The screen can stay on while you cook.</p></div><div class="feat anim-in"><span class="fi">⏱️</span><h3>Many timers at once</h3><p>Name each timer. The phone rings and tells you which one is done.</p></div><div class="feat anim-in"><span class="fi">🌗</span><h3>Light, dark, auto</h3><p>A warm design in 9 languages that follows your phone.</p></div><div class="feat anim-in"><span class="fi">☁️</span><h3>Safe backups</h3><p>Save to a file on your phone, or to a private folder in your Google Drive.</p></div></div><section class="safe"><span class="safe-ic">🛡️</span><div><h2>Your data stays yours</h2><p>No account, no ads, no tracking. We do not have a server, so your recipes never come to us.</p><p class="links"><a href="privacy.html">Privacy policy →</a> <a href="terms.html">Terms of service →</a></p></div></section></main>
+<footer><p data-ui="rights">© 2026 rowSoft. Made for people who love to cook.</p><p><a class="contact" href="https://github.com/roworit/RecipeBox/issues" data-ui="contact">Contact</a> · <a href="privacy.html" data-ui="privacy">Privacy policy</a> · <a href="terms.html" data-ui="terms">Terms of service</a></p></footer>
 </div>
-<footer>© 2026 rowSoft · <a class="contact" href="#">Contact</a></footer>
-</div>
-<script>
-// Contact link: the "Issues" page of this site's GitHub repository (works on any username.github.io/repo address)
-(function(){var h=location.hostname,p=location.pathname.split("/").filter(Boolean);if(/\.github\.io$/.test(h)&&p.length){var u="https://github.com/"+h.split(".")[0]+"/"+p[0]+"/issues";document.querySelectorAll("a.contact").forEach(function(a){a.href=u})}})();
-</script>
-</body></html>
+</body>
+</html>
